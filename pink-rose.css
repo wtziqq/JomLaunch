@@ -1,14 +1,9 @@
 /* ==========================================================================
-<<<<<<< HEAD
    JomLaunch — Pink Rose Theme
-=======
-   JomLaunch — Black & Gold Theme
->>>>>>> master
    ========================================================================== */
 
+/* Core palette */
 :root {
-    /* Core palette */
-<<<<<<< HEAD
     --blush: #fff7f8;
     --blush-deep: #fdeef1;
     --surface: #ffffff;
@@ -32,41 +27,15 @@
     --radius: 16px;
     --shadow: 0 18px 45px rgba(122, 42, 70, 0.12);
     --shadow-soft: 0 8px 22px rgba(122, 42, 70, 0.08);
-=======
-    --black: #050505;
-    --black-soft: #0b0b0d;
-    --surface: #111114;
-    --surface-raised: #17171b;
-
-    /* Gold palette */
-    --gold: #d4af37;
-    --gold-light: #f5e0a3;
-    --gold-deep: #a67c00;
-    --gold-glow: rgba(212, 175, 55, 0.35);
-
-    /* Text */
-    --text: #e9e6df;
-    --text-muted: #a8a29a;
-
-    /* Lines & effects */
-    --line: rgba(212, 175, 55, 0.22);
-    --line-strong: rgba(212, 175, 55, 0.55);
-    --radius: 14px;
-    --shadow: 0 18px 45px rgba(0, 0, 0, 0.65);
->>>>>>> master
 
     /* Layout */
     --content-width: 1120px;
     --gutter: clamp(1rem, 4vw, 2.5rem);
 }
 
-/* --------------------------------------------------------------------------
-   Reset
-   -------------------------------------------------------------------------- */
+/* Reset */
 
-*,
-*::before,
-*::after {
+*, *::before, *::after {
     box-sizing: border-box;
 }
 
@@ -85,19 +54,11 @@ body {
     line-height: 1.7;
     color: var(--text);
 
-<<<<<<< HEAD
     background-color: var(--blush);
     background-image:
         radial-gradient(circle at 12% 0%, rgba(244, 167, 188, 0.35), transparent 45%),
         radial-gradient(circle at 88% 100%, rgba(217, 160, 140, 0.28), transparent 50%),
         linear-gradient(180deg, #fff7f8 0%, #fdeef1 55%, #fff7f8 100%);
-=======
-    background-color: var(--black);
-    background-image:
-        radial-gradient(circle at 15% 0%, rgba(212, 175, 55, 0.14), transparent 45%),
-        radial-gradient(circle at 85% 100%, rgba(212, 175, 55, 0.1), transparent 50%),
-        linear-gradient(180deg, #050505 0%, #0a0a0c 55%, #050505 100%);
->>>>>>> master
     background-attachment: fixed;
 
     display: flex;
@@ -108,18 +69,11 @@ body {
 }
 
 ::selection {
-<<<<<<< HEAD
     background: var(--rose);
     color: #ffffff;
-=======
-    background: var(--gold);
-    color: var(--black);
->>>>>>> master
 }
 
-/* --------------------------------------------------------------------------
-   Site title
-   -------------------------------------------------------------------------- */
+/* Site title */
 
 body > h1 {
     margin: 0 0 clamp(1.25rem, 3vw, 2rem);
@@ -132,32 +86,19 @@ body > h1 {
 
     background: linear-gradient(
         100deg,
-<<<<<<< HEAD
         var(--rose-deep) 0%,
         var(--rose) 30%,
         var(--rose-light) 55%,
         var(--rose-gold) 100%
-=======
-        var(--gold-deep) 0%,
-        var(--gold-light) 35%,
-        var(--gold) 60%,
-        var(--gold-light) 100%
->>>>>>> master
     );
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
 
-<<<<<<< HEAD
     filter: drop-shadow(0 6px 18px rgba(201, 67, 107, 0.18));
-=======
-    filter: drop-shadow(0 0 26px rgba(212, 175, 55, 0.28));
->>>>>>> master
 }
 
-/* --------------------------------------------------------------------------
-   Navigation
-   -------------------------------------------------------------------------- */
+/* Navigation */
 
 nav {
     width: 100%;
@@ -175,17 +116,10 @@ nav ul {
     justify-content: center;
     gap: clamp(0.4rem, 1.5vw, 0.9rem);
 
-<<<<<<< HEAD
     background: rgba(255, 255, 255, 0.82);
     border: 1px solid var(--line);
     border-radius: 999px;
     box-shadow: var(--shadow-soft);
-=======
-    background: linear-gradient(180deg, rgba(23, 23, 27, 0.9), rgba(9, 9, 11, 0.9));
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    box-shadow: inset 0 1px 0 rgba(245, 224, 163, 0.08), var(--shadow);
->>>>>>> master
     backdrop-filter: blur(10px);
 }
 
@@ -212,48 +146,28 @@ nav a {
 
 nav a:hover,
 nav a:focus-visible {
-<<<<<<< HEAD
     color: var(--rose-deep);
     background: var(--rose-mist);
     border-color: var(--line-strong);
     box-shadow: 0 0 18px var(--rose-glow);
-=======
-    color: var(--gold-light);
-    background: rgba(212, 175, 55, 0.12);
-    border-color: var(--line-strong);
-    box-shadow: 0 0 22px rgba(212, 175, 55, 0.2);
->>>>>>> master
 }
 
 /* Current page (index.html) */
+
 nav a[href="index.html"] {
-<<<<<<< HEAD
     color: #ffffff;
     background: linear-gradient(135deg, var(--rose-light), var(--rose) 55%, var(--rose-deep));
     border-color: transparent;
     box-shadow: 0 6px 18px rgba(201, 67, 107, 0.3);
-=======
-    color: var(--black);
-    background: linear-gradient(135deg, var(--gold-light), var(--gold) 55%, var(--gold-deep));
-    border-color: transparent;
-    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.28);
->>>>>>> master
 }
 
 nav a[href="index.html"]:hover,
 nav a[href="index.html"]:focus-visible {
-<<<<<<< HEAD
     color: #ffffff;
     box-shadow: 0 8px 24px rgba(201, 67, 107, 0.45);
-=======
-    color: var(--black);
-    box-shadow: 0 8px 26px rgba(212, 175, 55, 0.45);
->>>>>>> master
 }
 
-/* --------------------------------------------------------------------------
-   Main content
-   -------------------------------------------------------------------------- */
+/* Main content */
 
 main {
     width: 100%;
@@ -261,33 +175,26 @@ main {
     padding: clamp(1.5rem, 4vw, 3rem);
 
     text-align: center;
-<<<<<<< HEAD
     background: linear-gradient(160deg, var(--surface) 0%, var(--surface-tint) 100%);
-=======
-    background: linear-gradient(160deg, var(--surface-raised) 0%, var(--surface) 100%);
->>>>>>> master
     border: 1px solid var(--line);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
+    border-radius: 16px;
+    box-shadow: 0 18px 45px rgba(122, 42, 70, 0.12);
     position: relative;
     overflow: hidden;
 }
 
-<<<<<<< HEAD
 /* Soft rose accent along the top edge of the card */
-=======
-/* Thin gold accent along the top edge of the card */
->>>>>>> master
+
 main::before {
     content: "";
     position: absolute;
     inset: 0 0 auto 0;
-<<<<<<< HEAD
     height: 3px;
     background: linear-gradient(90deg, transparent, var(--rose), var(--rose-gold), transparent);
 }
 
 /* Faint rose halo behind the card */
+
 main::after {
     content: "";
     position: absolute;
@@ -303,10 +210,6 @@ main::after {
 main > * {
     position: relative;
     z-index: 1;
-=======
-    height: 2px;
-    background: linear-gradient(90deg, transparent, var(--gold), transparent);
->>>>>>> master
 }
 
 main h2 {
@@ -315,11 +218,7 @@ main h2 {
     font-weight: 700;
     line-height: 1.25;
     letter-spacing: 0.02em;
-<<<<<<< HEAD
     color: var(--rose-deep);
-=======
-    color: var(--gold-light);
->>>>>>> master
 }
 
 main p {
@@ -330,38 +229,22 @@ main p {
 }
 
 main a {
-<<<<<<< HEAD
     color: var(--rose);
     text-decoration-color: rgba(201, 67, 107, 0.45);
-=======
-    color: var(--gold);
-    text-decoration-color: rgba(212, 175, 55, 0.45);
->>>>>>> master
     text-underline-offset: 0.22em;
     transition: color 0.2s ease, text-decoration-color 0.2s ease;
 }
 
 main a:hover,
 main a:focus-visible {
-<<<<<<< HEAD
     color: var(--rose-deep);
     text-decoration-color: var(--rose-deep);
-=======
-    color: var(--gold-light);
-    text-decoration-color: var(--gold-light);
->>>>>>> master
 }
 
-/* --------------------------------------------------------------------------
-   Accessibility
-   -------------------------------------------------------------------------- */
+/* Accessibility */
 
 a:focus-visible {
-<<<<<<< HEAD
     outline: 2px solid var(--rose);
-=======
-    outline: 2px solid var(--gold);
->>>>>>> master
     outline-offset: 3px;
 }
 
@@ -378,11 +261,9 @@ a:focus-visible {
     }
 }
 
-/* --------------------------------------------------------------------------
-   Responsive breakpoints
-   -------------------------------------------------------------------------- */
+/* Responsive breakpoints */
 
-/* Tablets */
+@Tablets
 @media (max-width: 768px) {
     body {
         padding-top: 2.25rem;
@@ -398,7 +279,6 @@ a:focus-visible {
     }
 }
 
-/* Large phones */
 @media (max-width: 560px) {
     body > h1 {
         letter-spacing: 0.1em;
@@ -418,7 +298,6 @@ a:focus-visible {
     }
 }
 
-/* Small phones */
 @media (max-width: 380px) {
     :root {
         --gutter: 1rem;
@@ -433,7 +312,6 @@ a:focus-visible {
     }
 }
 
-/* Landscape phones — keep things compact vertically */
 @media (max-height: 480px) and (orientation: landscape) {
     body {
         padding-top: 1.25rem;
